@@ -1,0 +1,2 @@
+# Anagram-Machine
+Calculates Anagrams
